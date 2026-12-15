@@ -732,14 +732,18 @@ i18n = ["Babel (>=2.7)"]
 
 [[package]]
 name = "lefthook"
-version = "1.13.0"
+version = "2.3.3"
 description = "Git hooks manager. Fast, powerful, simple."
 optional = false
 python-versions = ">=3.6"
 groups = ["dev"]
 files = [
-    {file = "lefthook-1.13.0-py3-none-any.whl", hash = "sha256:e823dafb007f82992d7bd13ff5c771ecb1b9b2c73a528479e5253b02212b2dfb"},
-    {file = "lefthook-1.13.0.tar.gz", hash = "sha256:a6b076024a69f395e428e86a543128e46a01133a083717a1cb9894b11c604ea3"},
+    {file = "lefthook-2.3.3-py3-none-macosx_10_15_x86_64.whl", hash = "sha256:df3b7c1c6d11bff3ea7fad20169e0b72c1eee3fdf276768295a0e3a3519935db"},
+    {file = "lefthook-2.3.3-py3-none-macosx_11_0_arm64.whl", hash = "sha256:5534121fcf95b8be45cd94849b90d9465c3cd44daa67dbefb9bc06345182fa58"},
+    {file = "lefthook-2.3.3-py3-none-manylinux_2_17_aarch64.musllinux_1_1_aarch64.whl", hash = "sha256:195166d8def45eccf0bba9c6f4305f05f85ebeb16bac80325c231e09cd98a9e9"},
+    {file = "lefthook-2.3.3-py3-none-manylinux_2_17_x86_64.musllinux_1_1_x86_64.whl", hash = "sha256:611685a4fa341049a981191dd7859c90658142c5fe28aa16fd521e689fefcaf1"},
+    {file = "lefthook-2.3.3-py3-none-win_amd64.whl", hash = "sha256:70afb347bb94c76167d4b531f9fc51cebfc8a5280dd1835c31d250a318a1c018"},
+    {file = "lefthook-2.3.3-py3-none-win_arm64.whl", hash = "sha256:d662529db7c21fb96d82bbc38ebc299a788d495e571a6fb910e8155bbd294cdf"},
 ]
 
 [[package]]
@@ -1864,4 +1868,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.13"
-content-hash = "14e3e362e3617c10ee272d0a4a9cf8c12a2bc4ae829edff23a91eac4b1290948"
+content-hash = "12908a133dfb4e4b0f9c26d735b4fe88b61e49f2961d1bb60239c0559fdea8a3"
